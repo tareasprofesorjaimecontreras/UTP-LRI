@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e6658"/><stop offset="1" stop-color="#102f2b"/></linearGradient></defs>
+ <rect width="512" height="512" rx="112" fill="url(#g)"/>
+ <circle cx="256" cy="205" r="164" fill="#f8f7f0" stroke="#c59b48" stroke-width="10"/>
+ <circle cx="256" cy="205" r="145" fill="#173d58" stroke="#d7b96f" stroke-width="3"/>
+ <text x="256" y="99" fill="#fff" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1">LICEO REPÚBLICA DE ITALIA</text>
+ <circle cx="256" cy="214" r="91" fill="#f7f4e9" stroke="#c59b48" stroke-width="4"/>
+ <path d="M187 151h46v126h-46z" fill="#16834b"/><path d="M233 151h46v126h-46z" fill="#fff"/><path d="M279 151h46v126h-46z" fill="#d43c38"/>
+ <path d="M187 151h138v126H187z" fill="none" stroke="#173d58" stroke-width="4"/>
+ <g fill="#173d58" font-family="Georgia,serif" font-size="38" font-weight="bold" text-anchor="middle"><text x="210" y="230">L</text><text x="256" y="230">R</text><text x="302" y="230">I</text></g>
+ <text x="256" y="420" fill="#fff" text-anchor="middle" font-family="Arial,sans-serif" font-size="83" font-weight="900" letter-spacing="3">UTP</text>
+</svg>
